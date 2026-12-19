@@ -32,6 +32,22 @@ The random seed is fixed (`20261127`). `figs.py` reruns the 10-replication valid
 
 ## Re-running the scoping check
 
+# Governing τ – Replication Supplement
+
+Supplement for "Architecting Organizational Cyber Resilience: A Governance-Centric
+Model of Policy Translation Latency" (ICCCA 2027).
+
+## Contents
+- `tau_experiments.ipynb` – all experiments (E0–E2); runs on Google Colab (Runtime → Run all).
+- `results/` – output tables (CSV) and figures used in Section VI.
+
+## Data (public, downloaded by the notebook; snapshot 19 Dec 2026)
+CISA KEV catalog, NVD JSON feeds (fkie-cad mirror), FIRST EPSS daily scores,
+Debian security tracker, DSA list and Debian 12 point-release announcements.
+
+## License
+MIT
+
 Open each URL in `openalex_queries.txt`; the record count is the `meta.count` field of the JSON response. Counts grow as OpenAlex indexes new records.
 
 ## Licence
