@@ -1,4 +1,0 @@
-path,n fixed,median tau (d),p25,p75,p90,share tau<=0 (embargo)
-DSA (urgent),5405.0,4.0,1.0,21.0,64.0,0.13
-Point release (scheduled),945.0,106.0,47.0,220.0,439.0,0.02
-Not fixed (censored),12032.0,,,,,

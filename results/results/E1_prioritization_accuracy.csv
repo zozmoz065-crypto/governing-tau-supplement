@@ -1,6 +1,0 @@
-rule,n_cves,n_kev,a (share of KEV prioritized),a 95% CI,1 - a (misprioritized),flagged share of all CVEs,precision
-CVSS >= 9.0 (critical),140496,674,0.372,"[0.335, 0.408]",0.628,0.143,0.0125
-CVSS >= 7.0 (high+),140496,674,0.868,"[0.843, 0.893]",0.132,0.516,0.0081
-EPSS >= 0.10 at publication,140072,667,0.088,"[0.067, 0.109]",0.912,0.001,0.3352
-EPSS top 5% at publication,140072,667,0.069,"[0.049, 0.087]",0.931,0.001,0.4381
-EPSS top 5% (no leakage),139826,421,0.031,"[0.017, 0.048]",0.969,0.001,0.1806
