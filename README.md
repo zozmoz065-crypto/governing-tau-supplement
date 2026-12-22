@@ -40,6 +40,10 @@ Model of Policy Translation Latency" (ICCCA 2027).
 ## Contents
 - `tau_experiments.ipynb` – all experiments (E0–E2); runs on Google Colab (Runtime → Run all).
 - `results/` – output tables (CSV) and figures used in Section VI.
+- - `results_v3/` – Cox models for Debian and Ubuntu (Table IV), the Ubuntu cohort,
+  and Figures 1 and 3 of the paper.
+- Experiment E3 (Ubuntu 22.04 LTS) uses Canonical's public OSV feed:
+  https://github.com/canonical/ubuntu-security-notices
 
 ## Data (public, downloaded by the notebook; snapshot 19 Dec 2026)
 CISA KEV catalog, NVD JSON feeds (fkie-cad mirror), FIRST EPSS daily scores,
