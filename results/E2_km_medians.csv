@@ -1,0 +1,5 @@
+group,n,events,KM median tau (d)
+DSA (urgent),5405,5405,4.0
+Point release (scheduled),945,945,106.0
+Other,17287,5846,inf
+"Priority (KEV, CVSS≥9 or high urgency)",1095,504,269.0
