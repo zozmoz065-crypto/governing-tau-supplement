@@ -77,7 +77,7 @@ for G in (1.5, 3.0, 4.5):
     tau = T*np.log(phi0*Lc/(T*thetaLx))
     c5.append([G, round(T, 2), round(tau, 2), round(phi0*np.exp(-tau/T), 3), round(thetaLx*tau + Lc*phi0*np.exp(-tau/T), 2)])
 out['cor5a'] = c5
-json.dump(out, open('/home/claude/analysis.json', 'w'), indent=1, default=float)
+json.dump(out, open('analysis.json', 'w'), indent=1, default=float)
 print(json.dumps(out, indent=1, default=float))
 
 # ---------- Figure 4 regenerated ----------
@@ -110,4 +110,4 @@ a1.set_title('(b) Resources lower latency only towards F(G)', loc='left')
 a1.legend(frameon=False); a1.grid(alpha=.3)
 for a in ax:
     a.spines['top'].set_visible(False); a.spines['right'].set_visible(False)
-plt.tight_layout(); plt.savefig('/home/claude/fig4_new.png')
+plt.tight_layout(); plt.savefig('fig4_new.png')
